@@ -1,0 +1,4 @@
+warehouse_id,robot_id,total_snapshots,first_step,last_step
+WH-01,AGV-01,5,0,4
+WH-02,AGV-01,5,0,4
+WH-03,AGV-01,5,0,4

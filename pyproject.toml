@@ -1,0 +1,18 @@
+
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agv-fleet-auditor"
+version = "1.0.0"
+description = "Fleet efficiency auditor for warehouse AGV telemetry"
+requires-python = ">=3.10"
+dependencies = ["pandas"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["fleet_auditor*"]

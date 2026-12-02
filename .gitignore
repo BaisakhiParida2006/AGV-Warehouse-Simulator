@@ -1,0 +1,18 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build files
+build/
+src/*.egg-info/
+*.egg-info/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store

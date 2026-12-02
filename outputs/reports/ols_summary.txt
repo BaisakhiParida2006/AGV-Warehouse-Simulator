@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             cycle_time   R-squared:                       0.989
+Model:                            OLS   Adj. R-squared:                  0.989
+Method:                 Least Squares   F-statistic:                     6380.
+Date:                Wed, 02 Dec 2026   Prob (F-statistic):               0.00
+Time:                        14:20:37   Log-Likelihood:                -741.86
+No. Observations:                 350   AIC:                             1496.
+Df Residuals:                     344   BIC:                             1519.
+Df Model:                           5                                         
+Covariance Type:            nonrobust                                         
+==========================================================================================
+                             coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------------------
+Intercept                  4.7433      0.668      7.106      0.000       3.430       6.056
+congestion                 7.8621      0.976      8.052      0.000       5.942       9.782
+active_agvs                1.0803      0.186      5.795      0.000       0.714       1.447
+congestion:active_agvs     5.2528      0.294     17.874      0.000       4.675       5.831
+order_size                 4.0094      0.026    156.080      0.000       3.959       4.060
+station_load               3.3231      0.413      8.045      0.000       2.511       4.136
+==============================================================================
+Omnibus:                        0.167   Durbin-Watson:                   1.844
+Prob(Omnibus):                  0.920   Jarque-Bera (JB):                0.267
+Skew:                          -0.040   Prob(JB):                        0.875
+Kurtosis:                       2.891   Cond. No.                         108.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

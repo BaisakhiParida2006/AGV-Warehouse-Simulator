@@ -1,0 +1,6 @@
+step,robot_id,x,y,status
+0,AGV-01,0,0,Moving
+1,AGV-01,1,0,Moving
+2,AGV-01,1,1,Moving
+3,AGV-01,2,1,Moving
+4,AGV-01,2,2,Moving
